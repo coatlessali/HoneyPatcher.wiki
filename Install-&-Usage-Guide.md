@@ -14,7 +14,7 @@
 8. From now on, to open HoneyPatcher, open a Terminal, drag `HoneyPatcher.sh` onto the Terminal window, and press enter.
 
 # Install on Steam Deck (KDE Plasma):
-1. On Steam Deck, install [Homebrew](https://brew.sh/) and run `brew install mono xdelta`. On other Linux distributions, install `mono` and `xdelta` using your distributions package manager. The names may be slightly different.
+1. On Steam Deck, install [Homebrew](https://gist.github.com/uyjulian/105397c59e95f79f488297bb08c39146) and run `brew install mono xdelta`. On other Linux distributions, install `mono` and `xdelta` using your distributions package manager. The names may be slightly different.
 2. Download `HoneyPatcher-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
 3. Extract `HoneyPatcher-Linux.zip` and enter the `HoneyPatcher-Linux` folder.
 4. Right click `HoneyPatcher.sh` and click "Properties".
