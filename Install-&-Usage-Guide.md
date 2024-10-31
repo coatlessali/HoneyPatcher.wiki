@@ -15,6 +15,11 @@
 
 If this doesn't work, you can try running the Windows version through Whisky/WINE. WINE-Mono is required.
 
+# Install on Linux (from source):
+You can also run HoneyPatcher directly by cloning this git repo, and running the `HoneyPatcher.py` script included, using Python. You will need `tk`, `guizero`, and `mono`. This is how I personally run it on my system. You can also use the Windows version with WINE.
+
+Note you can technically "run" HoneyPatcher on FreeBSD, but without the `psarc` tool being compatible with FreeBSD it's basically useless. If you're using FreeBSD, I'd suggest running HoneyPatcher with WINE.
+
 # Install on Steam Deck (KDE Plasma):
 The Linux version of HoneyPatcher has been pulled due to bugs, and I suggest running the Windows version through Proton.
 1. Enter Desktop Mode.
@@ -36,11 +41,6 @@ Note that your USRDIR may be in one of the following places:
 /run/media/mmcblk0p1/Emulation/storage/rpcs3/dev_hdd0/game
 ```
 And your serial number may be different from `NPUB30927`, if your game is EU/JP.
-
-# Install on Linux (from source):
-You can also run HoneyPatcher directly by cloning this git repo, and running the `HoneyPatcher.py` script included, using Python. The Python dependencies are: `tk`, and `guizero`. You will also need `mono`.
-
-Note you can technically "run" HoneyPatcher on FreeBSD, but without the `psarc` tool being compatible with FreeBSD it's basically useless. If you're using FreeBSD, I'd suggest running HoneyPatcher with WINE.
 
 # Usage
 
