@@ -21,7 +21,7 @@ You can also run HoneyPatcher directly by cloning this git repo, and running the
 Note you can technically "run" HoneyPatcher on FreeBSD, but without the `psarc` tool being compatible with FreeBSD it's basically useless. If you're using FreeBSD, I'd suggest running HoneyPatcher with WINE.
 
 # Install on Steam Deck (KDE Plasma):
-The Linux version of HoneyPatcher has been pulled due to bugs, and I suggest running the Windows version through Proton.
+The Linux version of HoneyPatcher has been pulled due to bugs, and I suggest running the Windows version through Proton. **Please read these instructions thoroughly, as missing any step can result in a broken HoneyPatcher.**
 1. Enter Desktop Mode.
 2. Grab the Windows version of HoneyPatcher, and extract it somewhere safe.
 3. Add `HoneyPatcher.exe` to Steam as a non-steam game, and force it to run with Proton Experimental in the properties.
