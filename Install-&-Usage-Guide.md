@@ -13,18 +13,38 @@
 7. Add `chmod +x` to the beginning of the command. Then press enter. ![Screenshot 2024-10-19 at 11 28 22 PM](https://github.com/user-attachments/assets/9bd64cd5-8fec-423b-85ad-9faef65de4b8)
 8. From now on, to open HoneyPatcher, open a Terminal, drag `HoneyPatcher.sh` onto the Terminal window, and press enter.
 
+If this doesn't work, you can try running the Windows version through Whisky/WINE. WINE-Mono is required.
+
 # Install on Steam Deck (KDE Plasma):
-The Linux version of HoneyPatcher has been pulled as it required installing external dependencies and was generally buggy. This is not something I'm comfortable asking the users of HoneyPatcher to do. Instead, you should run it with Proton using the instructions below.
+The Linux version of HoneyPatcher has been pulled as it required installing external dependencies and was generally buggy. This is not something I'm comfortable asking the users of HoneyPatcher to do. Instead, you should run it with Bottles using the instructions below.
 1. Enter Desktop Mode.
-2. Open RPCS3, and right click Sonic the Fighters. Then, `Open Folder` -> `Open HDD Game Folder`. This will open the game folder in Dolphin file manager.
-3. Drag and drop the `USRDIR` folder onto your Desktop, and click "Link Here".
-4. Grab the Windows version of HoneyPatcher, and extract it somewhere safe.
-5. Add `HoneyPatcher.exe` to Steam as a non-steam game, and force it to run with Proton in the properties.
-6. Open `HoneyPatcher.exe` with Steam.
-7. Click "Select USRDIR", and go to `Z:\home\deck\Desktop\USRDIR`, and select it.
-8. Use HoneyPatcher as usual.
+2. Grab the Windows version of HoneyPatcher, and extract it somewhere safe.
+3. Add `HoneyPatcher.exe` to Steam as a non-steam game, and force it to run with Proton Experimental in the properties.
+4. Open `HoneyPatcher.exe` with Steam to generate a WINEPREFIX, then *click the close button in Steam, and **then** click close on HoneyPatcher's window*. Do this every time you close HoneyPatcher.
+5. Install Protontricks from the Discover Store, and open it. **It may ask you to provide some permissions. If it does, just follow the instructions, and then reopen it.**
+6. Select "HoneyPatcher.exe", and click OK.
+7. Select "Select the default wineprefix", and click OK.
+8. Select "Run winecfg", and click OK.
+9. Click the "Drives" tab, checkmark "Show dot files", and click Apply, then OK.
+10. Close Protontricks, and reopen HoneyPatcher via Steam. Use it as usual.
+
+Note that your USRDIR may be in one of the following places:
+```
+/home/deck/.config/rpcs3/dev_hdd0/game/NPUB30927/USRDIR
+/home/deck/.var/app/net.rpcs3.RPCS3/config/rpcs3/dev_hdd0/game/NPUB30927/USRDIR
+/home/deck/Emulation/storage/rpcs3/dev_hdd0/game/NPUB30927/USRDIR
+/run/media/mmcblk0p1/Emulation/storage/rpcs3/dev_hdd0/game
+```
+And your serial number may be different from `NPUB30927`, if your game is EU/JP.
 
 # Install on Linux (from source):
-You can also run HoneyPatcher directly by cloning this git repo, and running the `HoneyPatcher.py` script included, using Python. The dependencies are: `tk`, and `guizero`.
+You can also run HoneyPatcher directly by cloning this git repo, and running the `HoneyPatcher.py` script included, using Python. The Python dependencies are: `tk`, and `guizero`. You will also need `mono`.
 
 Note you can technically "run" HoneyPatcher on FreeBSD, but without the `psarc` tool being compatible with FreeBSD it's basically useless. If you're using FreeBSD, I'd suggest running HoneyPatcher with WINE.
+
+# Usage
+
+1. Click "select USRDIR", and navigate to your USRDIR. This will be inside `dev_hdd0/game/NPUB30927`. If you have a EU/JP copy of Sonic the Fighters, the Serial may be different.
+2. Drag any mods you wish to install into the `mods` folder. There are some in `sample_mods` for you to try.
+3. Click "Install all mods". Note that if any mods conflict, the one lowest in alphanumerical order will take precedent.
+4. To restore Sonic the Fighters to an unmodified state, click "Restore Backup".
