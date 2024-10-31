@@ -16,7 +16,7 @@
 If this doesn't work, you can try running the Windows version through Whisky/WINE. WINE-Mono is required.
 
 # Install on Steam Deck (KDE Plasma):
-The Linux version of HoneyPatcher has been pulled as it required installing external dependencies and was generally buggy. This is not something I'm comfortable asking the users of HoneyPatcher to do. Instead, you should run it with Bottles using the instructions below.
+The Linux version of HoneyPatcher has been pulled due to bugs, and I suggest running the Windows version through Proton.
 1. Enter Desktop Mode.
 2. Grab the Windows version of HoneyPatcher, and extract it somewhere safe.
 3. Add `HoneyPatcher.exe` to Steam as a non-steam game, and force it to run with Proton Experimental in the properties.
