@@ -14,11 +14,17 @@
 8. From now on, to open HoneyPatcher, open a Terminal, drag `HoneyPatcher.sh` onto the Terminal window, and press enter.
 
 # Install on Steam Deck (KDE Plasma):
-1. On Steam Deck, install [Homebrew](https://gist.github.com/uyjulian/105397c59e95f79f488297bb08c39146) and run `brew install mono xdelta`. On other Linux distributions, install `mono` and `xdelta` using your distributions package manager. The names may be slightly different.
-2. Download `HoneyPatcher-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
-3. Extract `HoneyPatcher-Linux.zip` and enter the `HoneyPatcher-Linux` folder.
-4. Right click `HoneyPatcher.sh` and click "Properties".
-5. Under the permissions tab, check the box that says "Allow Execution".
-6. Close the properties window.
-7. Right click `HoneyPatcher.sh` and click "Run in Konsole".
+The Linux version of HoneyPatcher has been pulled as it required installing external dependencies and was generally buggy. This is not something I'm comfortable asking the users of HoneyPatcher to do. Instead, you should run it with Proton using the instructions below.
+1. Enter Desktop Mode.
+2. Open RPCS3, and right click Sonic the Fighters. Then, `Open Folder` -> `Open HDD Game Folder`. This will open the game folder in Dolphin file manager.
+3. Drag and drop the `USRDIR` folder onto your Desktop, and click "Link Here".
+4. Grab the Windows version of HoneyPatcher, and extract it somewhere safe.
+5. Add `HoneyPatcher.exe` to Steam as a non-steam game, and force it to run with Proton in the properties.
+6. Open `HoneyPatcher.exe` with Steam.
+7. Click "Select USRDIR", and go to `Z:\home\deck\Desktop\USRDIR`, and select it.
+8. Use HoneyPatcher as usual.
 
+# Install on Linux (from source):
+You can also run HoneyPatcher directly by cloning this git repo, and running the `HoneyPatcher.py` script included, using Python. The dependencies are: `tk`, and `guizero`.
+
+Note you can technically "run" HoneyPatcher on FreeBSD, but without the `psarc` tool being compatible with FreeBSD it's basically useless. If you're using FreeBSD, I'd suggest running HoneyPatcher with WINE.
