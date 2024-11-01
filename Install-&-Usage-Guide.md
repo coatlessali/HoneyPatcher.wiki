@@ -44,6 +44,8 @@ And your serial number may be different from `NPUB30927`, if your game is EU/JP.
 
 # Usage
 
+NOTE: If you have any mods already installed, you will need a clean copy of STF before using. You can right click STF, -> "Manage Game" -> "Remove HDD Game", and then at the top left corner, "File" -> "Install packages/RAPs/EDATs...", and reinstall your STF PKG file.
+
 1. Click "select USRDIR", and navigate to your USRDIR. This will be inside `dev_hdd0/game/NPUB30927`. If you have a EU/JP copy of Sonic the Fighters, the Serial may be different.
 2. Drag any mods you wish to install into the `mods` folder. There are some in `sample_mods` for you to try.
 3. Click "Install all mods". Note that if any mods conflict, the one lowest in alphanumerical order will take precedent.
