@@ -5,7 +5,7 @@
 
 # Install on MacOS:
 1. Follow the instructions for installing [Homebrew](https://brew.sh/) on MacOS. (If you have it already, you can skip this step.)
-2. Open the Terminal app and type `brew install mono xdelta`, then press enter.
+2. Open the Terminal app and type `brew install mono`, then press enter.
 3. Download `HoneyPatcher-macOS.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
 4. Double click `HoneyPatcher-macOS.zip` in your Downloads folder in Finder.
 5. Enter the newly created `HoneyPatcher` folder.
