@@ -10,8 +10,6 @@ This requires .NET framework.
 3. Enter the `HoneyPatcher-macOS` folder, and right click `HoneyPatcher.app`, then click "Open".
 4. Allow the app through Gatekeeper.
 
-If this doesn't work, you can try running the Windows version through Whisky/WINE. WINE-Mono is required.
-
 # Install on Linux/Steam Deck (Desktop Mode):
 1. Download `HoneyPatcher-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
 2. Extract `HoneyPatcher-Linux.zip`.
