@@ -1,16 +1,16 @@
 # Install on Windows:
 This requires .NET framework.
-1. Download `HoneyPatcher-V6-PRERELEASE-Windows.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
-2. Extract `HoneyPatcher-V6-PRERELEASE-Windows.zip` .
-3. Enter the `HoneyPatcher-V6-PRERELEASE-Windows` folder, and open `HoneyPatcher.exe`.
+1. Download `HoneyPatcher-V7-PRERELEASE-Windows.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Extract `HoneyPatcher-V7-PRERELEASE-Windows.zip` .
+3. Enter the `HoneyPatcher-V7-PRERELEASE-Windows` folder, and open `HoneyPatcher.exe`.
 
 # Install on macOS:
 Support for macOS is discontinued at this time. You can clone the repo's source code and try running it with Godot mono if you wish.
 
 # Install on Linux/Steam Deck (Desktop Mode):
-1. Download `HoneyPatcher-V6-PRERELEASE-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
-2. Extract `HoneyPatcher-V6-PRERELEASE-Linux.zip`.
-3. Enter the `HoneyPatcher-V6-PRERELEASE-Linux` folder, and open `HoneyPatcher.x86_64`.
+1. Download `HoneyPatcher-V7-PRERELEASE-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Extract `HoneyPatcher-V7-PRERELEASE-Linux.zip`.
+3. Enter the `HoneyPatcher-V7-PRERELEASE-Linux` folder, and open `HoneyPatcher.x86_64`.
 
 Note that your USRDIR may be in one of the following places:
 ```
@@ -35,17 +35,20 @@ NOTE: If you have any mods already installed, you will need a clean copy of STF 
 
 # Creating mods (file replacement)
 1. Take your `rom` folder (located in your `USRDIR`) and copy it somewhere.
-2. Extract all psarc and farc files. You can do this in HoneyPatcher by clicking "Install all mods..." with no mods in the mods folder.
+2. Extract all psarc, farc, and acb files. You can do this in HoneyPatcher by clicking "Install all mods..." with no mods in the mods folder.
 3. Delete any remaining psarc and farc files.
-4. Replace the files you wish to modify. For HD UI textures, you'll need to run them through `fixheader.py` first.
+4. Replace the files you wish to modify. You can replace DDS, HCA, or pretty much any other filetype the game has.
 5. Delete any remaining unmodified files.
 6. Select all files in your copied `rom` folder, and send them to a compressed zip file.
 
 NOTE: Patching the string_array via bytes will be deprecated in the future in favor of Skyth's DatabaseConverter tool.
 
-# Creating rom hacks (rom patching)
+# Creating rom hacks (rom patching) (Version 5)
 1. Click the "Open workbench..." button.
 2. Place copies of the `.bin` files located in `USRDIR/rom/*_rom/` and the `string_array_*.bin` files from `USRDIR/rom/string_array.farc` into the `original/<game>` folder, where `<game>` is the shorthand name of the game you're planning to modify. 
 3. Place any modified copies in the `modified/<game>` folder.
 4. Type a name in HoneyPatcher, and click "Create patches...".
 5. Take any patches generated (including the `.loc` files) and send them to a compressed zip file. You can combine these with files for file replacement as well.
+
+# Creating model replacements (Version 7AAX)
+More instructions will be given at a later date. The accepted format is a combination of a `stfmat`, `stfmdl`, and `stfuvs` file. Simply name all of these files to `XXXX_Y.Z`, where `XXXX` is the **4-digit model ID** for the model you want to replace, `Y` is the name of the model, and `Z` is the file extension. Zip all of the files up, and you're done.
