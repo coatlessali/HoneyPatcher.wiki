@@ -51,4 +51,4 @@ NOTE: Patching the string_array via bytes will be deprecated in the future in fa
 5. Take any patches generated (including the `.loc` files) and send them to a compressed zip file. You can combine these with files for file replacement as well.
 
 # Creating model replacements (Version 7AAX)
-More instructions will be given at a later date. The accepted format is a combination of a `stfmat`, `stfmdl`, and `stfuvs` file. Simply name all of these files to `XXXX_Y.Z`, where `XXXX` is the **4-digit model ID** for the model you want to replace, `Y` is the name of the model, and `Z` is the file extension. Zip all of the files up, and you're done.
+More instructions will be given at a later date. Bekzii's tools can be used to make these. The accepted format is a combination of a `stfmat`, `stfmdl`, and `stfuvs` file. Simply name all of these files to `XXXX_Y.Z`, where `XXXX` is the **4-digit model ID** for the model you want to replace, `Y` is the name of the model, and `Z` is the file extension. Zip all of the files up, and you're done.
