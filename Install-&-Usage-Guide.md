@@ -1,16 +1,16 @@
 # Install on Windows:
 This requires .NET framework.
-1. Download `HoneyPatcher-V7-PRERELEASE-Windows.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
-2. Extract `HoneyPatcher-V7-PRERELEASE-Windows.zip` .
-3. Enter the `HoneyPatcher-V7-PRERELEASE-Windows` folder, and open `HoneyPatcher.exe`.
+1. Download `HoneyPatcher-V7-Windows.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Extract `HoneyPatcher-V7-Windows.zip` .
+3. Enter the `HoneyPatcher-V7-Windows` folder, and open `HoneyPatcher.exe`.
 
 # Install on macOS:
 Support for macOS is discontinued at this time. You can clone the repo's source code and try running it with Godot mono if you wish.
 
 # Install on Linux/Steam Deck (Desktop Mode):
-1. Download `HoneyPatcher-V7-PRERELEASE-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
-2. Extract `HoneyPatcher-V7-PRERELEASE-Linux.zip`.
-3. Enter the `HoneyPatcher-V7-PRERELEASE-Linux` folder, and open `HoneyPatcher.x86_64`.
+1. Download `HoneyPatcher-V7-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Extract `HoneyPatcher-V7-Linux.zip`.
+3. Enter the `HoneyPatcher-V7-Linux` folder, and open `HoneyPatcher.x86_64`.
 
 Note that your USRDIR may be in one of the following places:
 ```
