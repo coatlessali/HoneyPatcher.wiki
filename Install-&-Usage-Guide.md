@@ -9,7 +9,7 @@ This requires .NET framework.
 3. Enter the `HoneyPatcher-*-Windows` folder, and open `HoneyPatcher.exe`.
 
 ## Install on macOS:
-Support for macOS is discontinued at this time. You can clone the repo's source code and try running it with Godot mono if you wish, or donate to help me get a Mac for development/testing.
+TODO: you will need to let hp through gatekeeper, I'll write more later
 
 ## Install on Linux/Steam Deck (Desktop Mode):
 1. Download `HoneyPatcher-*-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
