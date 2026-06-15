@@ -63,11 +63,9 @@ Starting with Version 8, you can check the "Logoskip" switch in HoneyPatcher to 
 5. Delete any remaining unmodified files.
 6. Select all files in the `rom` folder, and send them to a compressed zip file.
 
-NOTE: Patching the string_array via bytes will be deprecated in the future in favor of Skyth's DatabaseConverter tool.
-
 ## Creating rom hacks (rom patching)
 1. Click the "Open workbench..." button.
-2. Place copies of the `.bin` files located in `USRDIR/rom/*_rom/` and the `string_array_*.bin` files from `USRDIR/rom/string_array.farc` into the `original/<game>` folder, where `<game>` is the shorthand name of the game you're planning to modify. 
+2. Place copies of the `.bin` files located in `USRDIR/rom/*_rom/` into the `original/<game>` folder, where `<game>` is the shorthand name of the game you're planning to modify. 
 3. Place any modified copies in the `modified/<game>` folder.
 4. Type a name in HoneyPatcher, and click "Create patches...".
 5. Take any patches generated (including the `.loc` files) and send them to a compressed zip file. You can combine these with files for file replacement as well.
