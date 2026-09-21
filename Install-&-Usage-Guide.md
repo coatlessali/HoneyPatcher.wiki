@@ -9,7 +9,11 @@ This requires .NET framework.
 3. Enter the `HoneyPatcher-*-Windows` folder, and open `HoneyPatcher.exe`.
 
 ## Install on macOS:
-TODO: you will need to let hp through gatekeeper, I'll write more later
+1. Download `HoneyPatcher-*-macOS.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Extract `HoneyPatcher-*-macOS.zip`.
+3. Open HoneyPatcher by right clicking and clicking "Open".
+4. Allow HoneyPatcher through gatekeeper.
+5. HoneyPatcher should autodetect your RPCS3 install.
 
 ## Install on Linux/Steam Deck (Desktop Mode):
 1. Download `HoneyPatcher-*-Linux.zip` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
@@ -26,6 +30,14 @@ Note that your USRDIR may be in one of the following places, and HoneyPatcher wi
 You can find your game's serial number in RPCS3.
 
 <img width="488" height="39" alt="image" src="https://github.com/user-attachments/assets/f9a782f0-5e20-4c41-8f5b-b8fe26c1d0d3" />
+
+### Install on Android:
+1. Download `HoneyPatcher-*-Android.apk` from [Releases](https://github.com/coatlessali/HoneyPatcher/releases/).
+2. Install the APK file.
+3. Navigate to Settings -> Apps -> Special app access -> All files access -> HoneyPatcher, and allow HoneyPatcher to access all files.
+4. Copy your USRDIR to `/sdcard/USRDIR`.
+5. Use HoneyPatcher as normal. Its files will be stored at `/sdcard/HoneyPatcher`.
+6. Copy your USRDIR back to your emulator of choice's proper place.
 
 # Usage
 
